@@ -1,0 +1,6 @@
+{
+  "name": "AI Business Proposal Generator",
+  "description": "Generate high-quality, professional, client-ready business proposals tailored to client requirements, budget, timeline, and industry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
